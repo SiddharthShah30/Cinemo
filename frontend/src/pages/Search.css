@@ -1,0 +1,119 @@
+.search-page {
+  flex: 1;
+  padding: var(--grid-32) var(--grid-24);
+}
+
+.search-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.search-form {
+  margin-bottom: var(--grid-48);
+}
+
+.search-input-group {
+  display: flex;
+  gap: var(--grid-12);
+  margin-bottom: var(--grid-24);
+}
+
+.search-input {
+  flex: 1;
+  padding: var(--grid-12) var(--grid-16);
+  border: 1px solid var(--color-border-dark);
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--color-text-light);
+  font-size: 1rem;
+  border-radius: 2px;
+}
+
+.search-input:focus {
+  border-color: var(--color-accent);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.search-button {
+  padding: var(--grid-12) var(--grid-24);
+  background-color: var(--color-accent);
+  color: white;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.2s;
+}
+
+.search-button:hover:not(:disabled) {
+  background-color: var(--color-accent-dark);
+  transform: translateY(-1px);
+}
+
+.search-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.search-filters {
+  display: flex;
+  gap: var(--grid-24);
+}
+
+.search-filters label {
+  display: flex;
+  align-items: center;
+  gap: var(--grid-8);
+  font-size: 0.95rem;
+  cursor: pointer;
+  color: var(--color-text-light);
+}
+
+.search-filters input[type="radio"] {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+}
+
+.search-empty,
+.search-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  text-align: center;
+  color: var(--color-text-light);
+  opacity: 0.7;
+  font-size: 1.1rem;
+}
+
+.search-results {
+  margin-top: var(--grid-32);
+}
+
+.results-count {
+  margin-bottom: var(--grid-24);
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  opacity: 0.7;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: var(--grid-16);
+}
+
+@media (max-width: 768px) {
+  .search-page {
+    padding: var(--grid-16);
+  }
+
+  .search-input-group {
+    flex-direction: column;
+  }
+
+  .content-grid {
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: var(--grid-12);
+  }
+}

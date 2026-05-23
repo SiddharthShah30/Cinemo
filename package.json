@@ -1,0 +1,28 @@
+{
+  "name": "cinemo",
+  "version": "1.0.0",
+  "description": "Cross-platform streaming webapp for movies and TV shows",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend",
+    "mobile",
+    "desktop"
+  ],
+  "scripts": {
+    "install-all": "npm install && npm install --workspaces",
+    "backend:dev": "npm run dev --workspace=backend",
+    "backend:prod": "npm start --workspace=backend",
+    "frontend:dev": "npm start --workspace=frontend",
+    "frontend:build": "npm run build --workspace=frontend",
+    "mobile:dev": "npm start --workspace=mobile",
+    "mobile:build": "npm run build --workspace=mobile",
+    "desktop:dev": "npm run dev --workspace=desktop",
+    "desktop:build": "npm run build --workspace=desktop",
+    "dev": "npm run backend:dev & npm run frontend:dev",
+    "setup": "npm run install-all"
+  },
+  "keywords": ["streaming", "movies", "tv-shows", "cross-platform"],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,117 @@
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: var(--grid-16);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  padding: var(--grid-32);
+  border: 1px solid var(--color-border-dark);
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.login-title {
+  font-size: 2rem;
+  margin-bottom: var(--grid-4);
+  text-align: center;
+  color: var(--color-accent);
+}
+
+.login-subtitle {
+  text-align: center;
+  color: var(--color-text-light);
+  opacity: 0.7;
+  margin-bottom: var(--grid-32);
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--grid-16);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--grid-8);
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text-light);
+}
+
+.form-group input {
+  padding: var(--grid-12) var(--grid-12);
+  border: 1px solid var(--color-border-dark);
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--color-text-light);
+  border-radius: 2px;
+  font-size: 1rem;
+}
+
+.form-group input:focus {
+  border-color: var(--color-accent);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.form-group input::placeholder {
+  color: var(--color-text-light);
+  opacity: 0.5;
+}
+
+.login-button {
+  padding: var(--grid-12) var(--grid-16);
+  background-color: var(--color-accent);
+  color: white;
+  border: none;
+  font-weight: 500;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 2px;
+}
+
+.login-button:hover:not(:disabled) {
+  background-color: var(--color-accent-dark);
+  transform: translateY(-1px);
+}
+
+.login-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  padding: var(--grid-12);
+  background-color: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #fca5a5;
+  border-radius: 2px;
+  font-size: 0.9rem;
+}
+
+.login-footer {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: var(--grid-24);
+  color: var(--color-text-light);
+}
+
+.register-link {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.register-link:hover {
+  opacity: 0.8;
+}
